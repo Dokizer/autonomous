@@ -1,2 +1,2 @@
-# claude-skills
-Skills para o Claude
+# autoautonomous-execution
+Skill para sua LLM
